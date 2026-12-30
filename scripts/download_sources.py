@@ -11,6 +11,23 @@ from public_catalogue import public_response_bytes
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SOURCES = {
+    "raleigh-q7-on-a-carousel-1990-page1.jpg": "https://raleighhrmprogram.catalogaccess.com/api/images/45939",
+    "raleigh-q7-on-a-carousel-1990-page2.jpg": "https://raleighhrmprogram.catalogaccess.com/api/images/45940",
+    "raleigh-q7-carousel-stillness-1996-detail1.jpg": "https://raleighhrmprogram.catalogaccess.com/api/images/34553",
+    "raleigh-q7-carousel-stillness-1996-detail2.jpg": "https://raleighhrmprogram.catalogaccess.com/api/images/34554",
+    "raleigh-q7-news-20502.json": "https://raleighhrmprogram.catalogaccess.com/api/items/20502",
+    "raleigh-q7-news-20504.json": "https://raleighhrmprogram.catalogaccess.com/api/items/20504",
+    "raleigh-q7-news-20505.json": "https://raleighhrmprogram.catalogaccess.com/api/items/20505",
+    "digitalnc-carousel-fantasy-1979-12-05.pdf": "https://newspapers.digitalnc.org/lccn/sn91068706/1979-12-05/ed-1/seq-9.pdf",
+    "digitalnc-carousel-fantasy-1979-12-05.txt": "https://newspapers.digitalnc.org/lccn/sn91068706/1979-12-05/ed-1/seq-9/ocr.txt",
+    "digitalnc-q7-search-1974-1976.json": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&date1=1974&date2=1976&format=json",
+    "digitalnc-q7-pullen-carousel-page2.json": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=2",
+    "digitalnc-q7-pullen-carousel-page3.json": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=3",
+    "digitalnc-q7-pullen-carousel-page4.json": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=4",
+    "digitalnc-q7-pullen-norton.json": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+Norton&format=json",
+    "digitalnc-q7-pullen-sanding.json": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+sanding&format=json",
+    "digitalnc-q7-pullen-stripping.json": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+stripping&format=json",
+    "digitalnc-q7-carousel-norton.json": "https://newspapers.digitalnc.org/search/pages/results/?andtext=carousel+Norton&format=json",
     "raleigh-cat-18a-drawing.jpg": "https://raleighhrmprogram.catalogaccess.com/api/images/32631",
     "nca-pullen-rabbits-010.jpg": "https://carousels.org/psp/PullenPark/Pullen%20Park010.jpg",
     "nca-pullen-horse-rabbit-007.jpg": "https://carousels.org/psp/PullenPark/Pullen%20Park007.jpg",

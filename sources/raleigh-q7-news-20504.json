@@ -1,0 +1,155 @@
+{
+  "Item": {
+    "Id": 20504,
+    "ItemType": 3,
+    "ItemId": "PRCR2018.008.045",
+    "AlternativeItemId": "",
+    "AlternativeItemName": "",
+    "YearRangeFrom": 0,
+    "YearRangeTo": 0,
+    "Description": "The Complete Triangle & Co section of the August 30th, 2010 New and Observer. It includes an article on the restoration of Pullen Park, including pictures of work being done in the drained lake, the boarded up carousel building, and the kiddie boat ride. The paper came from Marvin Howell’s office.",
+    "CreationDate": "August 30, 2010",
+    "Title": "The News and Observer",
+    "ExhibitLabel": "",
+    "IsPublicAccess": true,
+    "OldNumber": "",
+    "CreatedDate": "2019-12-17T17:00:00",
+    "LastModifiedDate": "2026-03-16T19:22:49.233",
+    "CatalogDate": "2019-12-17T17:00:00",
+    "NumberOfCatalogItemImages": 6,
+    "NumberOfCatalogItemAttachments": 0,
+    "NumberOfCatalogItemUrls": {
+      "Value": 0,
+      "CatalogItemId": 20504
+    },
+    "Collection": {
+      "Id": 18328,
+      "Title": "Parks, Recreation, and Cultural Resources",
+      "Description": ""
+    },
+    "ItemName": {
+      "Id": 43012,
+      "Description": ""
+    },
+    "OtherName": null,
+    "CatalogItemDimension": {
+      "UnitsId": 0,
+      "Circumference": "",
+      "Depth": "",
+      "Diameter": "",
+      "Height": "",
+      "Length": "",
+      "Weight": "",
+      "Width": "",
+      "Count": 0,
+      "Details": null
+    },
+    "CatalogItemPhoto": {
+      "DimensionDetails": null,
+      "Copyrights": null,
+      "NegativeNumber": null,
+      "FrameNumber": null,
+      "SlideNumber": null,
+      "Frame": null,
+      "Photographer": null,
+      "Studio": null,
+      "ProcessingMethod": null,
+      "PrintSize": null,
+      "FilmSize": null,
+      "OriginalCopy": null,
+      "Event": null
+    },
+    "Images": [
+      {
+        "ImageObject": {
+          "Id": 40994,
+          "Caption": "Prcr2018.008.045 Front",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "2219x2281",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/40994"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 40995,
+          "Caption": "Prcr2018.008.045 Article Detail I",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "1965x3102",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/40995"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 40996,
+          "Caption": "Prcr2018.008.045 Article Detail Ii",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "1666x3456",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/40996"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 40997,
+          "Caption": "Prcr2018.008.045 Inside I",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "2334x2304",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/40997"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 40998,
+          "Caption": "Prcr2018.008.045 Inside Ii",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "2271x2304",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/40998"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 40999,
+          "Caption": "Prcr2018.008.045 Inside Iii",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "2271x2304",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/40999"
+        }
+      }
+    ]
+  },
+  "Title": "Parks, Recreation, and Cultural Resources - PRCR2018.008.045",
+  "ChildItems": [],
+  "RelatedRecords": [],
+  "Attachments": [],
+  "Urls": [],
+  "PublicationNote": "Research fields retained; unrelated account and administrative metadata removed. The publication manifest preserves the original response hash."
+}

@@ -221,8 +221,8 @@
   },
   {
     "file": "scripts/download_sources.py",
-    "bytes": 13966,
-    "sha256": "ec9bb8c80920a98a79d1d3fe69acda980b80c0b0a010c718c775356625f9f848"
+    "bytes": 16111,
+    "sha256": "9a441c6aef074a9400630b1ac413bf5a90e9ef47d0c0d1c618f9aeb3646b9baa"
   },
   {
     "file": "scripts/fetch_city_records.py",
@@ -535,9 +535,59 @@
     "sha256": "e46e374eb954491ffda3fb5b1194f20da1d3121e0bc39d677459b950cdfd381b"
   },
   {
+    "file": "sources/digitalnc-carousel-fantasy-1979-12-05.pdf",
+    "bytes": 1419006,
+    "sha256": "94c6052eaefb39e12069197ea5df634d08e20a91e709b8346ab3110809245b49"
+  },
+  {
+    "file": "sources/digitalnc-carousel-fantasy-1979-12-05.txt",
+    "bytes": 12283,
+    "sha256": "d85fccf7b1dd2d7affd477602b74e7c2bf14da3f5a86537779aeeb8c31a06dee"
+  },
+  {
+    "file": "sources/digitalnc-q7-carousel-norton.json",
+    "bytes": 288404,
+    "sha256": "5335b9e05f32d081286009670d0f3b2e0fa62e2213cd2f4273292653086f3883"
+  },
+  {
+    "file": "sources/digitalnc-q7-pullen-carousel-page2.json",
+    "bytes": 232552,
+    "sha256": "7ac4e586e0c74d257b23ae4d3fa323c12c728200b1c794b713016ff16c60ae52"
+  },
+  {
+    "file": "sources/digitalnc-q7-pullen-carousel-page3.json",
+    "bytes": 381096,
+    "sha256": "d47718cfd53c469797175534879e83f969282f2da98e51373d05b23e16aaa6e6"
+  },
+  {
+    "file": "sources/digitalnc-q7-pullen-carousel-page4.json",
+    "bytes": 31431,
+    "sha256": "ce89f32d27564dadb15efd6e151bc7911f6bf85837579393b842e724b71c382d"
+  },
+  {
+    "file": "sources/digitalnc-q7-pullen-norton.json",
+    "bytes": 275876,
+    "sha256": "a401b51c406855cb1b724b4a757158e8c9e1b2d6bde3bb1222922d0f6a142457"
+  },
+  {
+    "file": "sources/digitalnc-q7-pullen-sanding.json",
+    "bytes": 240961,
+    "sha256": "d3d012f3a12911347488cb2f421216b9530c9ac0bf21d8eaaaa0d4329b168701"
+  },
+  {
+    "file": "sources/digitalnc-q7-pullen-stripping.json",
+    "bytes": 273395,
+    "sha256": "bd7b948a6b636125ddbac1484f12a210d4097de64dd40c000afe463bb3f49c39"
+  },
+  {
+    "file": "sources/digitalnc-q7-search-1974-1976.json",
+    "bytes": 270129,
+    "sha256": "52c327fd122f56526302ff69ae7864e1e65ddb2c40ff93e9d16fbbe220eaf913"
+  },
+  {
     "file": "sources/download-manifest.json",
-    "bytes": 47366,
-    "sha256": "1d55a8d9a9f96c2b301e05a35d0d07a598c2dc512967bcfd33546776bf36b36f"
+    "bytes": 55470,
+    "sha256": "26ec2911eeee3605721c791e545e434a5195f96b285c41b3f191d131d38982aa"
   },
   {
     "file": "sources/nca-guide-003-promotion-restoration.pdf",
@@ -1853,6 +1903,81 @@
     "file": "sources/raleigh-project-2024/manifest.json",
     "bytes": 39110,
     "sha256": "af8d2bf3380e7d43c421abbb9be57951d22f3b1cd7c13e3a4d0f1477a3bcd8c9"
+  },
+  {
+    "file": "sources/raleigh-q7-carousel-stillness-1996-detail1.jpg",
+    "bytes": 172256,
+    "sha256": "3e7b48b9daf3d9574a70e0c218912cdf43abe9f7a5fd6c316919a08d31f46f9e"
+  },
+  {
+    "file": "sources/raleigh-q7-carousel-stillness-1996-detail2.jpg",
+    "bytes": 232758,
+    "sha256": "4df0131b14783e9d2689aae07bbd2439c14adbf662918134e22d763355d5b84b"
+  },
+  {
+    "file": "sources/raleigh-q7-news-20502.json",
+    "bytes": 3985,
+    "sha256": "3c82b2e6c6243548d8738cbda63e642ccb1ba33e9e6eef912b11428e25018797"
+  },
+  {
+    "file": "sources/raleigh-q7-news-20504.json",
+    "bytes": 4748,
+    "sha256": "3d9608b310e5e981ad0cbe1e857dece6522ea6e7f63a4defb1f1c0204b5f3fe3"
+  },
+  {
+    "file": "sources/raleigh-q7-news-20505.json",
+    "bytes": 3031,
+    "sha256": "edbf61f64e1b0c0078b7ff84241c91e9d3fa14dd98277f8eba9bd6efaa5bb51b"
+  },
+  {
+    "file": "sources/raleigh-q7-on-a-carousel-1990-page1.jpg",
+    "bytes": 173684,
+    "sha256": "c9071cc0623b74c990c543ee836a4b446e6b33c0bcee5f9442acddd825d658a4"
+  },
+  {
+    "file": "sources/raleigh-q7-on-a-carousel-1990-page2.jpg",
+    "bytes": 240057,
+    "sha256": "60939dd3c7233d68baf1af51f7a1a51647cef28f11e9854f1109d78d97fa1acc"
+  },
+  {
+    "file": "sources/raleigh-q7-search-appraisal.json",
+    "bytes": 91,
+    "sha256": "4f2ed60a2f614fe8d5ca1c0aad8f7b2ec729a3e0e617fe97484962a1c5684779"
+  },
+  {
+    "file": "sources/raleigh-q7-search-appraisal.request.json",
+    "bytes": 482,
+    "sha256": "51d82d7195b048573bc6b03c5945dad910526b2cab4cb6cdedae7ccca7cd2ca7"
+  },
+  {
+    "file": "sources/raleigh-q7-search-brochure.json",
+    "bytes": 1143,
+    "sha256": "e36757e192a9e9276e935336fa67740fdafb4fef7250fa95652f9288f566818a"
+  },
+  {
+    "file": "sources/raleigh-q7-search-brochure.request.json",
+    "bytes": 483,
+    "sha256": "3cb70f20fc3f56f36d187517dc58df862f9a5cd79d1e6bd3a2484922d6f74a74"
+  },
+  {
+    "file": "sources/raleigh-q7-search-history.json",
+    "bytes": 14972,
+    "sha256": "f0738aec8a175fb397634c0242a75ac9e8da502e280b1bc32d8d3eb0d6483307"
+  },
+  {
+    "file": "sources/raleigh-q7-search-history.request.json",
+    "bytes": 483,
+    "sha256": "5e6035c639bf8e5a44ac8ff557699937b15c03ea02ecc2bd88eeab9b71e1b019"
+  },
+  {
+    "file": "sources/raleigh-q7-search-newspaper.json",
+    "bytes": 10285,
+    "sha256": "ab53a75bcdd060e2908db2165bbc95384db765ee8a33531116fb8a66bbbf7edd"
+  },
+  {
+    "file": "sources/raleigh-q7-search-newspaper.request.json",
+    "bytes": 485,
+    "sha256": "803c49ef3a606b39dfc0125cf8ec40d6d55e1578c2f9533c2ce6bc8ee3894a6c"
   },
   {
     "file": "sources/raleigh-rabbit-4a-drawing.jpg",

@@ -1,0 +1,127 @@
+{
+  "Item": {
+    "Id": 20502,
+    "ItemType": 3,
+    "ItemId": "PRCR2018.008.043",
+    "AlternativeItemId": "",
+    "AlternativeItemName": "",
+    "YearRangeFrom": 0,
+    "YearRangeTo": 0,
+    "Description": "The Metro section of the December 2nd, 1996 News and Observer. It consists of only one broad sheet, the rest has not been retained. There is an article “Season ends in stillness for carousel” on the front page that continues on page 5. The whole article is present. The article is about the closing of the Pullen Park Carousel during the winter. This piece originally came from Marvin’s office.",
+    "CreationDate": "December 2, 1996",
+    "Title": "The News and Observer",
+    "ExhibitLabel": "",
+    "IsPublicAccess": true,
+    "OldNumber": "",
+    "CreatedDate": "2019-12-17T17:00:00",
+    "LastModifiedDate": "2026-03-16T19:22:49.157",
+    "CatalogDate": "2019-12-17T17:00:00",
+    "NumberOfCatalogItemImages": 4,
+    "NumberOfCatalogItemAttachments": 0,
+    "NumberOfCatalogItemUrls": {
+      "Value": 0,
+      "CatalogItemId": 20502
+    },
+    "Collection": {
+      "Id": 18328,
+      "Title": "Parks, Recreation, and Cultural Resources",
+      "Description": ""
+    },
+    "ItemName": {
+      "Id": 43012,
+      "Description": ""
+    },
+    "OtherName": null,
+    "CatalogItemDimension": {
+      "UnitsId": 0,
+      "Circumference": "",
+      "Depth": "",
+      "Diameter": "",
+      "Height": "",
+      "Length": "",
+      "Weight": "",
+      "Width": "",
+      "Count": 0,
+      "Details": null
+    },
+    "CatalogItemPhoto": {
+      "DimensionDetails": null,
+      "Copyrights": null,
+      "NegativeNumber": null,
+      "FrameNumber": null,
+      "SlideNumber": null,
+      "Frame": null,
+      "Photographer": null,
+      "Studio": null,
+      "ProcessingMethod": null,
+      "PrintSize": null,
+      "FilmSize": null,
+      "OriginalCopy": null,
+      "Event": null
+    },
+    "Images": [
+      {
+        "ImageObject": {
+          "Id": 34552,
+          "Caption": "Prcr2018.008.043 Front",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "2504x2092",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/34552"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 34553,
+          "Caption": "Prcr2018.008.043 Article Detail I",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "3090x1391",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/34553"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 34554,
+          "Caption": "Prcr2018.008.043 Article Detail Ii",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "2046x2515",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/34554"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 34555,
+          "Caption": "Prcr2018.008.043 Reverse",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "2635x2181",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/34555"
+        }
+      }
+    ]
+  },
+  "Title": "Parks, Recreation, and Cultural Resources - PRCR2018.008.043",
+  "ChildItems": [],
+  "RelatedRecords": [],
+  "Attachments": [],
+  "Urls": [],
+  "PublicationNote": "Research fields retained; unrelated account and administrative metadata removed. The publication manifest preserves the original response hash."
+}

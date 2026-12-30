@@ -1,0 +1,99 @@
+{
+  "Item": {
+    "Id": 20505,
+    "ItemType": 3,
+    "ItemId": "PRCR2018.008.046",
+    "AlternativeItemId": "",
+    "AlternativeItemName": "",
+    "YearRangeFrom": 0,
+    "YearRangeTo": 0,
+    "Description": "A clipping from the March 26th, 1990 News and Observer. The clipping is two pages stapled together, featuring the article “On a carousel”, which is about the restoration of the Pullen Park Carousel by Rosa Ragan. It includes pictures of the carousel and one of Rosa Ragan. This clipping came from the office of Marvin Howell.",
+    "CreationDate": "March 26, 1990",
+    "Title": "On a carousel",
+    "ExhibitLabel": "",
+    "IsPublicAccess": true,
+    "OldNumber": "",
+    "CreatedDate": "2019-12-17T17:00:00",
+    "LastModifiedDate": "2026-03-16T19:22:49.267",
+    "CatalogDate": "2019-12-17T17:00:00",
+    "NumberOfCatalogItemImages": 2,
+    "NumberOfCatalogItemAttachments": 0,
+    "NumberOfCatalogItemUrls": {
+      "Value": 0,
+      "CatalogItemId": 20505
+    },
+    "Collection": {
+      "Id": 18328,
+      "Title": "Parks, Recreation, and Cultural Resources",
+      "Description": ""
+    },
+    "ItemName": {
+      "Id": 42369,
+      "Description": ""
+    },
+    "OtherName": null,
+    "CatalogItemDimension": {
+      "UnitsId": 0,
+      "Circumference": "",
+      "Depth": "",
+      "Diameter": "",
+      "Height": "",
+      "Length": "",
+      "Weight": "",
+      "Width": "",
+      "Count": 0,
+      "Details": null
+    },
+    "CatalogItemPhoto": {
+      "DimensionDetails": null,
+      "Copyrights": null,
+      "NegativeNumber": null,
+      "FrameNumber": null,
+      "SlideNumber": null,
+      "Frame": null,
+      "Photographer": null,
+      "Studio": null,
+      "ProcessingMethod": null,
+      "PrintSize": null,
+      "FilmSize": null,
+      "OriginalCopy": null,
+      "Event": null
+    },
+    "Images": [
+      {
+        "ImageObject": {
+          "Id": 45939,
+          "Caption": "Prcr2018.008.046 Front",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "2029x2828",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/45939"
+        }
+      },
+      {
+        "ImageObject": {
+          "Id": 45940,
+          "Caption": "Prcr2018.008.046 Other Thing",
+          "IsRestricted": false,
+          "IsPublic": true,
+          "ImageDetails": "",
+          "Copyrights": "",
+          "ImageSize": "3201x2185",
+          "NegativeNumber": "",
+          "AltText": null,
+          "PublicImageUrl": "https://raleighhrmprogram.catalogaccess.com/api/images/45940"
+        }
+      }
+    ]
+  },
+  "Title": "Parks, Recreation, and Cultural Resources - PRCR2018.008.046",
+  "ChildItems": [],
+  "RelatedRecords": [],
+  "Attachments": [],
+  "Urls": [],
+  "PublicationNote": "Research fields retained; unrelated account and administrative metadata removed. The publication manifest preserves the original response hash."
+}

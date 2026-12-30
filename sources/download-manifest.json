@@ -1048,5 +1048,175 @@
     "bytes": 62403,
     "retrieved_utc": "2026-11-08T22:28:26.277052+00:00",
     "status": "saved"
+  },
+  {
+    "file": "digitalnc-carousel-fantasy-1979-12-05.pdf",
+    "url": "https://newspapers.digitalnc.org/lccn/sn91068706/1979-12-05/ed-1/seq-9.pdf",
+    "final_url": "https://newspapers.digitalnc.org/lccn/sn91068706/1979-12-05/ed-1/seq-9.pdf",
+    "content_type": "application/pdf",
+    "sha256": "94c6052eaefb39e12069197ea5df634d08e20a91e709b8346ab3110809245b49",
+    "bytes": 1419006,
+    "retrieved_utc": "2026-11-08T22:50:09.810951+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-carousel-fantasy-1979-12-05.txt",
+    "url": "https://newspapers.digitalnc.org/lccn/sn91068706/1979-12-05/ed-1/seq-9/ocr.txt",
+    "final_url": "https://newspapers.digitalnc.org/lccn/sn91068706/1979-12-05/ed-1/seq-9/ocr.txt",
+    "content_type": "text/plain; charset=UTF-8",
+    "sha256": "d85fccf7b1dd2d7affd477602b74e7c2bf14da3f5a86537779aeeb8c31a06dee",
+    "bytes": 12283,
+    "retrieved_utc": "2026-11-08T22:50:09.758017+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-q7-search-1974-1976.json",
+    "url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&date1=1974&date2=1976&format=json",
+    "final_url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&date1=1974&date2=1976&format=json",
+    "content_type": "application/json",
+    "sha256": "52c327fd122f56526302ff69ae7864e1e65ddb2c40ff93e9d16fbbe220eaf913",
+    "bytes": 270129,
+    "retrieved_utc": "2026-11-08T22:50:10.252364+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-q7-pullen-carousel-page2.json",
+    "url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=2",
+    "final_url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=2",
+    "content_type": "application/json",
+    "sha256": "7ac4e586e0c74d257b23ae4d3fa323c12c728200b1c794b713016ff16c60ae52",
+    "bytes": 232552,
+    "retrieved_utc": "2026-11-08T22:50:39.640874+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-q7-pullen-carousel-page3.json",
+    "url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=3",
+    "final_url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=3",
+    "content_type": "application/json",
+    "sha256": "d47718cfd53c469797175534879e83f969282f2da98e51373d05b23e16aaa6e6",
+    "bytes": 381096,
+    "retrieved_utc": "2026-11-08T22:50:39.904748+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-q7-pullen-carousel-page4.json",
+    "url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=4",
+    "final_url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+carousel&format=json&page=4",
+    "content_type": "application/json",
+    "sha256": "ce89f32d27564dadb15efd6e151bc7911f6bf85837579393b842e724b71c382d",
+    "bytes": 31431,
+    "retrieved_utc": "2026-11-08T22:50:39.134708+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-q7-pullen-norton.json",
+    "url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+Norton&format=json",
+    "final_url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+Norton&format=json",
+    "content_type": "application/json",
+    "sha256": "a401b51c406855cb1b724b4a757158e8c9e1b2d6bde3bb1222922d0f6a142457",
+    "bytes": 275876,
+    "retrieved_utc": "2026-11-08T22:50:58.563444+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-q7-pullen-sanding.json",
+    "url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+sanding&format=json",
+    "final_url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+sanding&format=json",
+    "content_type": "application/json",
+    "sha256": "d3d012f3a12911347488cb2f421216b9530c9ac0bf21d8eaaaa0d4329b168701",
+    "bytes": 240961,
+    "retrieved_utc": "2026-11-08T22:50:58.747998+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-q7-pullen-stripping.json",
+    "url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+stripping&format=json",
+    "final_url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=Pullen+stripping&format=json",
+    "content_type": "application/json",
+    "sha256": "bd7b948a6b636125ddbac1484f12a210d4097de64dd40c000afe463bb3f49c39",
+    "bytes": 273395,
+    "retrieved_utc": "2026-11-08T22:50:58.608190+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "digitalnc-q7-carousel-norton.json",
+    "url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=carousel+Norton&format=json",
+    "final_url": "https://newspapers.digitalnc.org/search/pages/results/?andtext=carousel+Norton&format=json",
+    "content_type": "application/json",
+    "sha256": "5335b9e05f32d081286009670d0f3b2e0fa62e2213cd2f4273292653086f3883",
+    "bytes": 288404,
+    "retrieved_utc": "2026-11-08T22:50:58.577893+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "raleigh-q7-news-20502.json",
+    "url": "https://raleighhrmprogram.catalogaccess.com/api/items/20502",
+    "final_url": "https://raleighhrmprogram.catalogaccess.com/api/items/20502",
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "3c82b2e6c6243548d8738cbda63e642ccb1ba33e9e6eef912b11428e25018797",
+    "bytes": 3985,
+    "retrieved_utc": "2026-11-08T22:52:53.515418+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "raleigh-q7-news-20504.json",
+    "url": "https://raleighhrmprogram.catalogaccess.com/api/items/20504",
+    "final_url": "https://raleighhrmprogram.catalogaccess.com/api/items/20504",
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "3d9608b310e5e981ad0cbe1e857dece6522ea6e7f63a4defb1f1c0204b5f3fe3",
+    "bytes": 4748,
+    "retrieved_utc": "2026-11-08T22:52:53.832173+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "raleigh-q7-news-20505.json",
+    "url": "https://raleighhrmprogram.catalogaccess.com/api/items/20505",
+    "final_url": "https://raleighhrmprogram.catalogaccess.com/api/items/20505",
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "edbf61f64e1b0c0078b7ff84241c91e9d3fa14dd98277f8eba9bd6efaa5bb51b",
+    "bytes": 3031,
+    "retrieved_utc": "2026-11-08T22:52:53.192602+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "raleigh-q7-on-a-carousel-1990-page1.jpg",
+    "url": "https://raleighhrmprogram.catalogaccess.com/api/images/45939",
+    "final_url": "https://raleighhrmprogram.catalogaccess.com/api/images/45939",
+    "content_type": "image/jpeg",
+    "sha256": "c9071cc0623b74c990c543ee836a4b446e6b33c0bcee5f9442acddd825d658a4",
+    "bytes": 173684,
+    "retrieved_utc": "2026-11-08T22:53:15.371999+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "raleigh-q7-on-a-carousel-1990-page2.jpg",
+    "url": "https://raleighhrmprogram.catalogaccess.com/api/images/45940",
+    "final_url": "https://raleighhrmprogram.catalogaccess.com/api/images/45940",
+    "content_type": "image/jpeg",
+    "sha256": "60939dd3c7233d68baf1af51f7a1a51647cef28f11e9854f1109d78d97fa1acc",
+    "bytes": 240057,
+    "retrieved_utc": "2026-11-08T22:53:15.401135+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "raleigh-q7-carousel-stillness-1996-detail1.jpg",
+    "url": "https://raleighhrmprogram.catalogaccess.com/api/images/34553",
+    "final_url": "https://raleighhrmprogram.catalogaccess.com/api/images/34553",
+    "content_type": "image/jpeg",
+    "sha256": "3e7b48b9daf3d9574a70e0c218912cdf43abe9f7a5fd6c316919a08d31f46f9e",
+    "bytes": 172256,
+    "retrieved_utc": "2026-11-08T22:53:15.275559+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "raleigh-q7-carousel-stillness-1996-detail2.jpg",
+    "url": "https://raleighhrmprogram.catalogaccess.com/api/images/34554",
+    "final_url": "https://raleighhrmprogram.catalogaccess.com/api/images/34554",
+    "content_type": "image/jpeg",
+    "sha256": "4df0131b14783e9d2689aae07bbd2439c14adbf662918134e22d763355d5b84b",
+    "bytes": 232758,
+    "retrieved_utc": "2026-11-08T22:53:15.368352+00:00",
+    "status": "saved"
   }
 ]
